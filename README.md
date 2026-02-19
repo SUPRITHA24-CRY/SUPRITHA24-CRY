@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there 👋  
+### I'm Sai Supritha K S
 
-<!--
-**SUPRITHA24-CRY/SUPRITHA24-CRY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student  
+💻 Passionate about Programming & Problem Solving  
+🌱 Currently learning and exploring new technologies  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+🔭 I’m currently working on improving my coding skills
+🌱 Learning Java, Data Structures 
+💡 Interested in Software Development & Technology
+🎯 Goal: To become a skilled Software Engineer
+
+
+## 🛠️ Skills & Technologies
+
+**Languages:**  
+Java | C | Python   
+
+**Core Concepts:**  
+Data Structures | OOP | Algorithms  
+
+
+## 📌 Projects
+
+
+🔹 **Data Structures Programs**  
+Sorting, Searching, Linked Lists, Trees  
+
+🔹 **Mini Academic Projects**  
+Java & C-based implementations  
+
+
+
