@@ -1,36 +1,55 @@
-# Hi there 👋  
-### I'm Sai Supritha K S
+# Hey, I'm Supritha! 👋
 
-🎓 Computer Science Student  
-💻 Passionate about Programming & Problem Solving  
-🌱 Currently learning and exploring new technologies  
+### 💻 Computer Science Engineering Student | Aspiring AI Engineer
 
+I'm a passionate Computer Science Engineering student who loves exploring technology, solving problems, and building meaningful projects.
+Currently learning, experimenting, and turning ideas into practical applications. 🚀
 
-## 🚀 About Me
+---
 
-🔭 I’m currently working on improving my coding skills
-🌱 Learning Java, Data Structures 
-💡 Interested in Software Development & Technology
-🎯 Goal: To become a skilled Software Engineer
+### 🌱 What I'm Currently Working On
 
+- 🐍 Improving my Python programming skills
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 💻 Building practical software projects
+- 🧠 Strengthening Data Structures and Algorithms
+- 🔧 Learning Git, GitHub and development tools
 
-## 🛠️ Skills & Technologies
+### 🛠️ Tech Stack
 
-**Languages:**  
-Java | C | Python   
+**Languages**
+- Python
+- Java
+- C
+- HTML
+- CSS
+- JavaScript
 
-**Core Concepts:**  
-Data Structures | OOP | Algorithms  
+**Tools & Technologies**
+- Git & GitHub
+- VS Code
+- MySQL
+- Streamlit
 
+**Areas of Interest**
+- Artificial Intelligence
+- Machine Learning
+- Software Development
+- Cybersecurity
 
-## 📌 Projects
+---
 
+### 🚀 Featured Projects
 
-🔹 **Data Structures Programs**  
-Sorting, Searching, Linked Lists, Trees  
+| Project | Description |
+|---|---|
+| 🛡️ Paytm Kavach | A security-focused project exploring digital payment protection. |
+| 🔍 Scam Detector | An offline analyzer for identifying potentially suspicious messages and URLs. |
+| 🌐 e-NFA to DFA | A web-based project for automata conversion and visualization. |
+---
 
-🔹 **Mini Academic Projects**  
-Java & C-based implementations  
+### ✨ My Philosophy
 
+"Don't just learn technology. Build something meaningful with it."
 
-
+⭐ Thanks for visiting my profile!
