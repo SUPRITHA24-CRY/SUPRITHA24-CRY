@@ -45,8 +45,7 @@ Currently learning, experimenting, and turning ideas into practical applications
 |---|---|
 | 🛡️ Paytm Kavach | A security-focused project exploring digital payment protection. |
 | 🔍 Scam Detector | An offline analyzer for identifying potentially suspicious messages and URLs. |
-| 🌐 e-NFA to DFA | A web-based project for automata conversion and visualization. |
----
+
 
 ### ✨ My Philosophy
 
